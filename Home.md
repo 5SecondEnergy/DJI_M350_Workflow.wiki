@@ -23,7 +23,10 @@ Required Materials:
      In the emlid flow app set the correction input to OFF and the correction output to LOCAL NTRIP. Next under base settings configure the settings to set the coordinate entry method to average single. Next, check the antenna height to make sure it matches the height of your tripod/stadia rod (standard stadia rod length is 2 meters). Finally set an averaging time for the emlid to estimate its location. The longer the averaging time the more accurate the base coordinates will be. For the most precise coordinates it is recommended to use the emlid studio program to perform ppk corrections with data from a nearby base station, however for less precise missions an estimation of 15-20 minutes typically suffices. After the point has finished averaging reconfigure the base settings to make it manual input. The emlid should automatically input the averaged base point into the manual coordinates, however if using post processed coordinates they will have to be entered manually. Ensure to take note of the base coordinates if you are planning on doing multiple flights over an extended period of time at the same location, as you should use the same base location and coordinates for consistency between missions.
 
 1.4 Setting the M350 to receive corrections from the emlid
+
      Set up the M350 drone and turn it on along with the controller. In the controller, connect the controller to the emlid's hotspot wifi. Next, enter the camera view of the drone and in the top right of the screen tap the three dots to access the settings. Inside the settings go into the RTK settings (displayed by a picture of a satellite) and 
+
+
 2. Setting
 3. Establishing Landing Zone
 **FLYING THE M350**
